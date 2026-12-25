@@ -11,3 +11,6 @@ assets/ocr/dictionary.txt
 vendor/**/*.dll
 vendor/**/*.lib
 data/
+
+# Local build output (foundations/docs/RELEASE-BUILDS.md)
+outputs/temporary/
