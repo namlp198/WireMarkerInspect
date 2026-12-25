@@ -1,0 +1,11 @@
+# Copy of foundations/templates/style/.clang-format - change it there, not in a product repo.
+# Rules: foundations/docs/coding/c.md. Apply to changed lines only (git clang-format); never to generated or vendored code.
+---
+BasedOnStyle: LLVM
+IndentWidth: 4
+# 0 keeps the line breaks the author wrote; aim at 100 columns (docs/coding/c.md).
+ColumnLimit: 0
+BreakBeforeBraces: Linux
+SortIncludes: Never
+AllowShortFunctionsOnASingleLine: Empty
+AlignConsecutiveMacros: Consecutive

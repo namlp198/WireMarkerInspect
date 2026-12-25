@@ -1,0 +1,14 @@
+# Copy of foundations/templates/style/.clang-tidy - change it there, not in a product repo.
+# Rules: foundations/docs/coding/c.md. A small set that finds bugs; style is clang-format's job.
+# signed-bitwise flags ordinary shifts of uint8_t/uint16_t (integer promotion); -Wsign-conversion covers the real cases.
+# The insecure-API check asks for C11 Annex K (memcpy_s ...), which newlib does not have.
+---
+Checks: >
+  -*,
+  bugprone-*,
+  clang-analyzer-*,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-signed-bitwise,
+  -clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling
+WarningsAsErrors: ''
+FormatStyle: file

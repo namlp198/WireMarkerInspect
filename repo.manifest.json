@@ -1,0 +1,11 @@
+{
+  "type": "app",
+  "languages": [
+    "csharp",
+    "cpp",
+    "powershell",
+    "shell"
+  ],
+  "docs": {},
+  "lintExclude": []
+}
