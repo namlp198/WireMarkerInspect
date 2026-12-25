@@ -2,6 +2,10 @@
 
 Windows x64 inspection application: WPF/.NET 8 UI, reusable image controls, C++/OpenCV/ONNX Runtime core.
 
+## Purpose
+
+Kiểm tra chữ in trên ống đánh dấu dây (wire marker) ở hai đầu bằng một camera: đọc OCR, so đúng chuỗi và chiều chữ, kết hợp so khớp mẫu đầu cos.
+
 ## Current status — 2026-09-04
 
 Matching diagnostics no longer turn an early feature-gate rejection into a misleading row of zero scores. Counts survive KNN/distance/mutual/RANSAC filtering; a valid diagnostic alignment can report appearance even below a feature gate, but that gate still forces NG. Unmeasured metrics display **N/A**, and results retain their threshold snapshot. Critical teaching parameters have amber `*` labels and impact tooltips. RUN/teaching color each check independently; recognized text is 18 DIP and check details 16 DIP, with scrollable small-window results. The exact reported model4/v8 cycle was replayed read-only: SIFT end 1 had 24/38 inliers (63.16% < 65%), not zero matches; NCC 0.989 / SSIM 0.912 / edge 0.694. End 2 had 4/12 inliers and invalid geometry. No saved thresholds, OCR rules, camera or PLC behavior were changed. See [diagnostic evidence and replay](docs/architecture/TERMINAL_MATCHING.md#diagnostic-evidence--2026-09-04).
